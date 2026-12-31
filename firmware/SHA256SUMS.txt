@@ -1,0 +1,5 @@
+# gzip 压缩包本身
+0c0115149e317788de5278ee0fe9137a8c302563efb86caf4ed6e6495a00a930  CityRadio_V1.0.69_app.bin.gz
+# 解压后得到的应用镜像
+ebf0a9e94cccdd4d894667902c51c9b0f573390c6d58e6980456906e72dc4e64  CityRadio_V1.0.69_app.bin
+4ab99e4b475424140baf4cd918baca010049f9bb4e55048297962c9ea3a580d6  stations.bin
