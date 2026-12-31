@@ -1,0 +1,6 @@
+.pio/
+__pycache__/
+*.pyc
+*.o
+*.exe
+src/fonts/font28.c
